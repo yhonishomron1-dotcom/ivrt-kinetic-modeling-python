@@ -1,0 +1,5 @@
+model,mean_aicc,mean_akaike_weight,units_best,mean_adj_r2,mean_rmse
+Zero-order,82.509,2.4537e-12,0,0.4482,22.759
+Higuchi,53.918,1.1908e-05,0,0.93628,7.6649
+First-order,26,0.61309,8,0.99323,2.4762
+Weibull,26.98,0.3869,4,0.99384,2.365
